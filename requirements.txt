@@ -9,3 +9,10 @@ tiktoken
 unstructured
 pdf2image
 pytesseract
+
+# Web application dependencies
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+itsdangerous

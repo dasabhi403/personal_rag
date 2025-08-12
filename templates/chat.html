@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Personal RAG</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container chat-container">
+        <div class="chat-header">
+            <h1>Personal RAG</h1>
+            <a href="/logout" class="button">Logout</a>
+        </div>
+        <div id="chat-box" class="chat-box">
+            <!-- Messages will be appended here -->
+        </div>
+        <form id="message-form" class="message-form">
+            <input type="text" id="message-input" placeholder="Ask a question about your documents..." autocomplete="off">
+            <button type="submit">Send</button>
+        </form>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
